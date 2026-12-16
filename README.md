@@ -2,7 +2,17 @@
 
 [**Download Dayline for Chrome (.zip)**](https://github.com/nikkitaylor00/dayline-for-x/releases/latest/download/Dayline-for-X.zip) · [Installation guide](#install) · [Dayline website](https://appsnack.lol/dayline)
 
-An independent, free Chrome extension for a more personal X feed. A neutral graphite and silver menu with System, Light and Dark appearance.
+[![Dayline for X showing 3,508 Views in the feed alongside the Controls and Analytics menus](dayline-hero.png)](https://appsnack.lol/dayline)
+
+## See views in your feed
+
+Dayline adds the time, date and view count above the action buttons when X provides the count. [Try the interactive demo](https://appsnack.lol/dayline#demo).
+
+| Without Dayline | With Dayline |
+| --- | --- |
+| ![Sample post without the view count](dayline-off.png) | ![The same post with 3,508 Views](dayline-on.png) |
+
+## Features
 
 - Restore loaded view counts and local dates in the feed, plus compact reply counters.
 - Save people and topics in Favorites (the profile save button appears only on other people’s profiles); choose a Spotlight color or open a favorites search.
